@@ -1,0 +1,13 @@
+{
+  "cpu_model": "Intel(R) Core(TM) Ultra 9 285H",
+  "cpu_clock_mhz": 3686,
+  "physical_cores": 16,
+  "logical_cpus": 16,
+  "total_ram": "31.4 GB",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.15.0",
+  "member": "Abdulaziz balobaid",
+  "start_method": "spawn",
+  "total_benchmark_s": 403.2,
+  "all_outputs_match_sequential": true
+}
