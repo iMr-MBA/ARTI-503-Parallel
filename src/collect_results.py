@@ -1,8 +1,9 @@
-"""Combine the Stage 3 result zips of all group members (for the group leader).
+"""Combine the Stage 3 results of all group members.
 
-Put every member's ``stage3_<Name>.zip`` in one folder, then run:
+Each member's results can be a ``stage3_<Name>.zip`` or the unzipped
+``stage3_<Name>/`` folder (as uploaded to results_stage3/ on GitHub). Run:
 
-    python -m src.collect_results --input member_zips/ --output combined/
+    python -m src.collect_results --input results_stage3/ --output results_stage3/combined/
 
 It writes
   * all_single.csv / all_batch.csv : every member's rows with CPU details;
@@ -40,6 +41,20 @@ def _read_zip(path: str) -> Dict[str, object]:
                 "batch": rows("stage3_batch.csv")}
 
 
+def _read_dir(path: str) -> Dict[str, object]:
+    def rows(name):
+        f = os.path.join(path, name)
+        if not os.path.exists(f):
+            return []
+        with open(f, encoding="utf-8") as fh:
+            return list(csv.DictReader(fh))
+
+    with open(os.path.join(path, "cpu_info.json"), encoding="utf-8") as fh:
+        info = json.load(fh)
+    return {"info": info, "single": rows("stage3_single.csv"),
+            "batch": rows("stage3_batch.csv")}
+
+
 def _write(path: str, rows: List[Dict[str, object]]) -> None:
     if not rows:
         return
@@ -56,19 +71,21 @@ def _write(path: str, rows: List[Dict[str, object]]) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Combine members' Stage 3 results.")
-    ap.add_argument("--input", required=True, help="Folder with stage3_*.zip files.")
+    ap.add_argument("--input", required=True, help="Folder with stage3_* zips or folders.")
     ap.add_argument("--output", default="combined/")
     args = ap.parse_args(argv)
     os.makedirs(args.output, exist_ok=True)
 
-    zips = sorted(glob.glob(os.path.join(args.input, "stage3_*.zip")))
+    zips = sorted(p for p in glob.glob(os.path.join(args.input, "stage3_*"))
+                  if p.endswith(".zip")
+                  or os.path.exists(os.path.join(p, "cpu_info.json")))
     if not zips:
-        print("No stage3_*.zip files found.")
+        print("No stage3_* results found.")
         return 1
 
     machines, all_single, all_batch, best = [], [], [], []
     for zp in zips:
-        d = _read_zip(zp)
+        d = _read_zip(zp) if zp.endswith(".zip") else _read_dir(zp)
         info = d["info"]
         member = info.get("member", os.path.basename(zp))
         cpu = {"member": member, "cpu_model": info.get("cpu_model"),
