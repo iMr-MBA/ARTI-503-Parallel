@@ -3,13 +3,13 @@
 | | |
 |---|---|
 | **Course** | ARTI 503 Parallel Architecture and Programming |
-| **Group** | Group 1 (G1) |
-| **Section** | Section 2 (9MS02) |
+| **Section** | 9MS2 |
+| **Group** | G1 |
 | **Instructor** | Dr Yasir Alguwaifli |
 | **Term** | Term 1, 2026/2027 |
 | **College** | College of Computer Science and Information Technology, Imam Abdulrahman Bin Faisal University |
 
-### Group 1 members
+### G1 members
 
 | # | Name | ID |
 |---|---|---|
