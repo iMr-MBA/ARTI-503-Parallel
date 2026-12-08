@@ -1,10 +1,29 @@
 # ARTI 503: Parallel Grayscale Conversion for Large-Scale Image Batches
 
-ARTI 503 Parallel Architecture and Programming, Term 1 2026/2027 (Dr Yasir Alguwaifli)
-College of Computer Science and Information Technology, Imam Abdulrahman Bin Faisal University
-Group G1, Section 9MS02: Mohammed Abdullah Alkhalifah (leader), Abdulaziz Balobaid,
-Abdulsalam Alessa, Ali Alhashem, Ali Alzayer, Hassan Al-Dhamen, Hassan AlShaqran,
-Mahdy Alabdulbaqi, Mohammed Almuallem, Mohammed Alqaffas, Saeid Alshomali
+| | |
+|---|---|
+| **Course** | ARTI 503 Parallel Architecture and Programming |
+| **Group** | Group 1 (G1) |
+| **Section** | Section 2 (9MS02) |
+| **Instructor** | Dr Yasir Alguwaifli |
+| **Term** | Term 1, 2026/2027 |
+| **College** | College of Computer Science and Information Technology, Imam Abdulrahman Bin Faisal University |
+
+### Group 1 members
+
+| # | Name | ID |
+|---|---|---|
+| 1 | Mohammed Abdullah Alkhalifah (Leader) | 2230006323 |
+| 2 | Abdulaziz Balobaid | 2240040089 |
+| 3 | Abdulsalam Alessa | 2230003739 |
+| 4 | Ali Alhashem | 2230007074 |
+| 5 | Ali Alzayer | 2230006372 |
+| 6 | Hassan Al-Dhamen | 2230002141 |
+| 7 | Hassan AlShaqran | 2230005918 |
+| 8 | Mahdy Alabdulbaqi | 2230003416 |
+| 9 | Mohammed Almuallem | 2230002043 |
+| 10 | Mohammed Alqaffas | 2230004260 |
+| 11 | Saeid Alshomali | 2230006066 |
 
 Each pixel is converted with the ITU-R BT.601 formula `Gray = 0.299 R + 0.587 G + 0.114 B`.
 
