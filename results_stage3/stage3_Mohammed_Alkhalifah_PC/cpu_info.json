@@ -1,0 +1,13 @@
+{
+  "cpu_model": "AMD Ryzen 7 8700G w/ Radeon 780M Graphics",
+  "cpu_clock_mhz": 4200,
+  "physical_cores": 8,
+  "logical_cpus": 16,
+  "total_ram": "31.1 GB",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.15.0",
+  "member": "Mohammed Alkhalifah PC",
+  "start_method": "spawn",
+  "total_benchmark_s": 333.8,
+  "all_outputs_match_sequential": true
+}

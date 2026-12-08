@@ -1,0 +1,13 @@
+{
+  "cpu_model": "Apple M1 Pro",
+  "cpu_clock_mhz": "Unknown",
+  "physical_cores": 10,
+  "logical_cpus": 10,
+  "total_ram": "16.0 GB",
+  "os_platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.11.2",
+  "member": "Mohammed Alkhalifah Mac",
+  "start_method": "spawn",
+  "total_benchmark_s": 544.4,
+  "all_outputs_match_sequential": true
+}
