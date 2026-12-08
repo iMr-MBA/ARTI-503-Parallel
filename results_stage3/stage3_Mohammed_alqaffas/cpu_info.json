@@ -1,0 +1,13 @@
+{
+  "cpu_model": "Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz",
+  "cpu_clock_mhz": 2808,
+  "physical_cores": 10,
+  "logical_cpus": 20,
+  "total_ram": "31.9 GB",
+  "os_platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.13.14",
+  "member": "Mohammed alqaffas",
+  "start_method": "spawn",
+  "total_benchmark_s": 747.5,
+  "all_outputs_match_sequential": true
+}
