@@ -1,0 +1,13 @@
+{
+  "cpu_model": "AMD Ryzen 7 7800X3D 8-Core Processor",
+  "cpu_clock_mhz": 4200,
+  "physical_cores": 8,
+  "logical_cpus": 16,
+  "total_ram": "31.2 GB",
+  "os_platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.15.0",
+  "member": "Hassan AL Shaqran",
+  "start_method": "spawn",
+  "total_benchmark_s": 380.3,
+  "all_outputs_match_sequential": true
+}
