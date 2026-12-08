@@ -43,6 +43,14 @@ Each pixel is converted with the ITU-R BT.601 formula `Gray = 0.299 R + 0.587 G 
 | `src/profile_sequential.py` | Stage 1 profiling of the most time-consuming parts |
 | `src/image_utils.py` | Generate (seeded), load and save images |
 
+## Result folders
+
+| Folder | Stage | Contents |
+|---|---|---|
+| `results/` | Stage 1 | Sequential timings on machine 1 (AMD Ryzen 7 7700, Linux) |
+| `results_machine2/` | Stage 1 | Sequential timings on machine 2 (Intel Xeon E5-2673 v4, 64 cores, Linux) |
+| `results_stage3/` | Stage 3 | One folder per member's machine with the parallel results |
+
 ## How the parallel version works
 
 1. **One image, row blocks (data parallelism).** The image is split into one block of
