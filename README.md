@@ -1,13 +1,15 @@
-# ARTI 503 – Parallel Grayscale Conversion for Large-Scale Image Batches
+# ARTI 503: Parallel Grayscale Conversion for Large-Scale Image Batches
 
-ARTI 503 – Parallel Architecture and Programming, Term 1 2026–2027 (Dr Yasir Alguwaifli)
+ARTI 503 Parallel Architecture and Programming, Term 1 2026/2027 (Dr Yasir Alguwaifli)
 College of Computer Science and Information Technology, Imam Abdulrahman Bin Faisal University
-Group G1, Section 9MS02
+Group G1, Section 9MS02: Mohammed Abdullah Alkhalifah (leader), Abdulaziz Balobaid,
+Abdulsalam Alessa, Ali Alhashem, Ali Alzayer, Hassan Al-Dhamen, Hassan AlShaqran,
+Mahdy Alabdulbaqi, Mohammed Almuallem, Mohammed Alqaffas, Saeid Alshomali
 
 Each pixel is converted with the ITU-R BT.601 formula `Gray = 0.299 R + 0.587 G + 0.114 B`.
 
-* **Stage 1** – sequential baseline: an explicit nested Python loop over all pixels.
-* **Stage 3** – parallel version with Python `multiprocessing`, built on the same
+* **Stage 1**: sequential baseline, an explicit nested Python loop over all pixels.
+* **Stage 3**: parallel version with Python `multiprocessing`, built on the same
   per-pixel function, so the parallel output is identical to the sequential one.
 
 ## Files
@@ -17,7 +19,7 @@ Each pixel is converted with the ITU-R BT.601 formula `Gray = 0.299 R + 0.587 G 
 | `src/grayscale.py` | Stage 1 sequential conversion (`convert_sequential`, `convert_batch_sequential`) |
 | `src/grayscale_parallel.py` | Stage 3 parallel conversion: row blocks (`copy` and `shm`) and one image per task for batches |
 | `src/benchmark_parallel.py` | Stage 3 benchmark: sequential vs parallel, speed-up, efficiency, Karp-Flatt, correctness check |
-| `src/collect_results.py` | Combines the result zips of all members (group leader) |
+| `src/collect_results.py` | Combines the results of all members into tables and charts |
 | `src/benchmark.py` | Stage 1 sequential benchmark and CPU information |
 | `src/profile_sequential.py` | Stage 1 profiling of the most time-consuming parts |
 | `src/image_utils.py` | Generate (seeded), load and save images |
@@ -67,10 +69,10 @@ Keep the laptop plugged in and close other programs while it runs.
 | `cpu_info.json` | CPU model, cores, RAM, OS, Python version, start method |
 | `speedup_*.png` | Speed-up and efficiency charts |
 
-## Group leader: combine the results
+## Combine everyone's results
 
 ```bash
-python -m src.collect_results --input member_zips/ --output combined/
+python -m src.collect_results --input results_stage3/ --output results_stage3/combined/
 ```
 
 ## Stage 1 commands (sequential only)
