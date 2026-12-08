@@ -1,0 +1,13 @@
+{
+  "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700H",
+  "cpu_clock_mhz": 2688,
+  "physical_cores": 14,
+  "logical_cpus": 20,
+  "total_ram": "23.7 GB",
+  "os_platform": "Windows-11-10.0.26200-SP0",
+  "python_version": "3.14.6",
+  "member": "Abdulsalam",
+  "start_method": "spawn",
+  "total_benchmark_s": 613.5,
+  "all_outputs_match_sequential": true
+}
