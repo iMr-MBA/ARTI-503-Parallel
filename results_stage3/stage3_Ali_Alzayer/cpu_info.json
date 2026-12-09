@@ -1,0 +1,13 @@
+{
+  "cpu_model": "Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz",
+  "cpu_clock_mhz": 2904,
+  "physical_cores": 6,
+  "logical_cpus": 12,
+  "total_ram": "15.9 GB",
+  "os_platform": "Windows-10-10.0.19045-SP0",
+  "python_version": "3.15.0",
+  "member": "Ali Alzayer",
+  "start_method": "spawn",
+  "total_benchmark_s": 627.1,
+  "all_outputs_match_sequential": true
+}
