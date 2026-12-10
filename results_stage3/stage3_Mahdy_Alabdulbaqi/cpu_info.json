@@ -1,0 +1,13 @@
+{
+  "cpu_model": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "cpu_clock_mhz": 2918,
+  "physical_cores": 10,
+  "logical_cpus": 16,
+  "total_ram": "15.7 GB",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.14.0",
+  "member": "Mahdy Alabdulbaqi",
+  "start_method": "spawn",
+  "total_benchmark_s": 708.8,
+  "all_outputs_match_sequential": true
+}
