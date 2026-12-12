@@ -1,0 +1,13 @@
+{
+  "cpu_model": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "cpu_clock_mhz": 2496,
+  "physical_cores": 6,
+  "logical_cpus": 12,
+  "total_ram": "31.8 GB",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.15.0",
+  "member": "Saeid Alshomali",
+  "start_method": "spawn",
+  "total_benchmark_s": 423.7,
+  "all_outputs_match_sequential": true
+}
