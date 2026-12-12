@@ -1,0 +1,13 @@
+{
+  "cpu_model": "Apple M2",
+  "cpu_clock_mhz": "Unknown",
+  "physical_cores": 8,
+  "logical_cpus": 8,
+  "total_ram": "8.0 GB",
+  "os_platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python_version": "3.14.0",
+  "member": "Hassan Aldamen",
+  "start_method": "spawn",
+  "total_benchmark_s": 377.6,
+  "all_outputs_match_sequential": true
+}
