@@ -1,0 +1,14 @@
+member,cpu_model,physical_cores,logical_cpus,total_ram,os_platform,python_version,start_method,all_outputs_match_sequential
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,16,31.4 GB,Windows-11-10.0.26300-SP0,3.15.0,spawn,True
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,14,20,23.7 GB,Windows-11-10.0.26200-SP0,3.14.6,spawn,True
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,14,20,31.7 GB,Windows-11-10.0.26300-SP0,3.13.14,spawn,True
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,6,12,15.9 GB,Windows-10-10.0.19045-SP0,3.15.0,spawn,True
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,8,16,31.2 GB,Windows-11-10.0.26200-SP0,3.15.0,spawn,True
+Hassan Aldamen,Apple M2,8,8,8.0 GB,macOS-26.2-arm64-arm-64bit-Mach-O,3.14.0,spawn,True
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,10,16,15.7 GB,Windows-11-10.0.26300-SP0,3.14.0,spawn,True
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,10,16.0 GB,macOS-27.2.1-arm64-arm-64bit,3.11.2,spawn,True
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,8,16,31.1 GB,Windows-11-10.0.26300-SP0,3.15.0,spawn,True
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,8,16,30.2 GB,Linux-7.3.6-arch1-2-x86_64-with-glibc2.44,3.14.10,forkserver,True
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,64,23.4 GB,Linux-7.3.4-arch1-2-x86_64-with-glibc2.44,3.14.10,forkserver,True
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,10,20,31.9 GB,Windows-11-10.0.26200-SP0,3.13.14,spawn,True
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,6,12,31.8 GB,Windows-11-10.0.26300-SP0,3.15.0,spawn,True

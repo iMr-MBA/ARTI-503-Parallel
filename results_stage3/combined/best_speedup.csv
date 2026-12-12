@@ -1,0 +1,105 @@
+member,cpu_model,logical_cpus,case,best_workers,best_speedup,efficiency_at_best,seq_mean_s,par_mean_s
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 512x512 copy,4,2.6234,0.6558,0.048168,0.018361
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 512x512 shm,8,5.8178,0.7272,0.048168,0.008279
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 2048x2048 copy,16,5.8442,0.3653,0.776156,0.132807
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 2048x2048 shm,8,5.0506,0.6313,0.776156,0.153677
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 4096x4096 copy,16,5.7617,0.3601,3.981595,0.691044
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,single 4096x4096 shm,8,6.0742,0.7593,3.981595,0.65549
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,batch 10 images,16,5.1665,0.3229,12.60213,2.439194
+Abdulaziz balobaid,Intel(R) Core(TM) Ultra 9 285H,16,batch 30 images,16,4.7443,0.2965,30.561622,6.441786
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 512x512 copy,4,2.7841,0.696,0.087976,0.031599
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 512x512 shm,16,5.0354,0.3147,0.087976,0.017472
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 2048x2048 copy,16,3.7402,0.2338,1.466647,0.392131
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 2048x2048 shm,8,3.4742,0.4343,1.466647,0.422155
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 4096x4096 copy,16,3.6734,0.2296,5.891673,1.603856
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,single 4096x4096 shm,16,3.3723,0.2108,5.891673,1.747057
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,batch 10 images,16,3.2767,0.2048,15.714394,4.795835
+Abdulsalam,12th Gen Intel(R) Core(TM) i7-12700H,20,batch 30 images,16,3.369,0.2106,46.759008,13.879262
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 512x512 copy,16,3.6386,0.2274,0.054183,0.014891
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 512x512 shm,16,4.2707,0.2669,0.054183,0.012687
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 2048x2048 copy,16,5.266,0.3291,0.894258,0.169818
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 2048x2048 shm,16,5.2125,0.3258,0.894258,0.171562
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 4096x4096 copy,16,5.211,0.3257,3.622413,0.695149
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,single 4096x4096 shm,16,5.3195,0.3325,3.622413,0.680975
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,batch 10 images,16,4.3854,0.2741,11.331263,2.583885
+Ali Alhashem,13th Gen Intel(R) Core(TM) i5-13600K,20,batch 30 images,16,8.7559,0.5472,52.414836,5.986252
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 512x512 copy,8,2.732,0.3415,0.104515,0.038256
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 512x512 shm,8,4.2404,0.5301,0.104515,0.024647
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 2048x2048 copy,16,4.422,0.2764,1.547291,0.349911
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 2048x2048 shm,16,4.5747,0.2859,1.547291,0.338229
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 4096x4096 copy,16,4.6108,0.2882,6.483016,1.406053
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,single 4096x4096 shm,16,4.6571,0.2911,6.483016,1.392058
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,batch 10 images,16,4.1331,0.2583,18.227705,4.410131
+Ali Alzayer,Intel(R) Core(TM) i5-10400F CPU @ 2.90GHz,12,batch 30 images,16,5.1122,0.3195,53.202205,10.406968
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 512x512 copy,16,4.6793,0.2925,0.052498,0.011219
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 512x512 shm,16,5.4877,0.343,0.052498,0.009567
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 2048x2048 copy,16,6.0381,0.3774,0.894217,0.148096
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 2048x2048 shm,16,6.0681,0.3793,0.894217,0.147363
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 4096x4096 copy,16,6.0186,0.3762,3.601555,0.598406
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,single 4096x4096 shm,16,5.9672,0.3729,3.601555,0.603561
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,batch 10 images,16,5.4485,0.3405,10.38329,1.905711
+Hassan AL Shaqran,AMD Ryzen 7 7800X3D 8-Core Processor,16,batch 30 images,16,6.1349,0.3834,30.841063,5.027112
+Hassan Aldamen,Apple M2,8,single 512x512 copy,4,3.7795,0.9449,0.054526,0.014427
+Hassan Aldamen,Apple M2,8,single 512x512 shm,16,4.9601,0.31,0.054526,0.010993
+Hassan Aldamen,Apple M2,8,single 2048x2048 copy,16,4.9228,0.3077,0.835463,0.169712
+Hassan Aldamen,Apple M2,8,single 2048x2048 shm,8,4.8766,0.6096,0.835463,0.171321
+Hassan Aldamen,Apple M2,8,single 4096x4096 copy,16,5.7822,0.3614,4.10855,0.710555
+Hassan Aldamen,Apple M2,8,single 4096x4096 shm,16,5.6899,0.3556,4.10855,0.722081
+Hassan Aldamen,Apple M2,8,batch 10 images,4,2.7936,0.6984,9.450686,3.383021
+Hassan Aldamen,Apple M2,8,batch 30 images,4,3.466,0.8665,28.795875,8.30815
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 512x512 copy,4,1.1811,0.2953,0.058031,0.049132
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 512x512 shm,4,1.36,0.34,0.058031,0.042668
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 2048x2048 copy,16,1.527,0.0954,0.997725,0.653372
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 2048x2048 shm,16,1.5613,0.0976,0.997725,0.639036
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 4096x4096 copy,4,1.9372,0.4843,5.198104,2.683298
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,single 4096x4096 shm,16,2.0325,0.127,5.198104,2.557441
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,batch 10 images,16,2.7026,0.1689,19.962282,7.386302
+Mahdy Alabdulbaqi,13th Gen Intel(R) Core(TM) i7-13620H,16,batch 30 images,8,2.2756,0.2845,47.056527,20.67853
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 512x512 copy,8,5.1758,0.647,0.077345,0.014944
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 512x512 shm,16,6.497,0.4061,0.077345,0.011905
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 2048x2048 copy,16,7.4451,0.4653,1.471587,0.197659
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 2048x2048 shm,16,7.3656,0.4604,1.471587,0.199791
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 4096x4096 copy,16,6.5358,0.4085,5.933803,0.907886
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,single 4096x4096 shm,16,6.898,0.4311,5.933803,0.860216
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,batch 10 images,16,6.5319,0.4082,16.287898,2.493577
+Mohammed Alkhalifah Mac,Apple M1 Pro,10,batch 30 images,16,6.3768,0.3985,49.051901,7.692289
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 512x512 copy,8,3.1583,0.3948,0.057183,0.018105
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 512x512 shm,16,6.0716,0.3795,0.057183,0.009418
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 2048x2048 copy,16,6.2661,0.3916,0.887255,0.141595
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 2048x2048 shm,16,6.2335,0.3896,0.887255,0.142336
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 4096x4096 copy,16,5.7167,0.3573,3.278966,0.573575
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,single 4096x4096 shm,16,5.5829,0.3489,3.278966,0.587321
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,batch 10 images,16,5.37,0.3356,9.603832,1.788427
+Mohammed Alkhalifah PC,AMD Ryzen 7 8700G w/ Radeon 780M Graphics,16,batch 30 images,16,6.188,0.3868,29.056303,4.695584
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 512x512 copy,8,4.8178,0.6022,0.065788,0.013655
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 512x512 shm,16,6.7638,0.4227,0.065788,0.009727
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 2048x2048 copy,16,6.024,0.3765,0.922974,0.153216
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 2048x2048 shm,16,5.7496,0.3593,0.922974,0.160529
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 4096x4096 copy,16,5.8543,0.3659,3.588223,0.612921
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,single 4096x4096 shm,16,5.5624,0.3477,3.588223,0.645081
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,batch 10 images,16,5.6473,0.353,10.637864,1.883709
+Mohammed Almuallem M1,AMD Ryzen 7 7700 8-Core Processor,16,batch 30 images,16,6.4735,0.4046,32.0316,4.948096
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 512x512 copy,16,6.9617,0.4351,0.174153,0.025016
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 512x512 shm,16,11.1313,0.6957,0.174153,0.015645
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 2048x2048 copy,64,8.6561,0.1353,2.542802,0.293757
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 2048x2048 shm,64,8.5112,0.133,2.542802,0.298758
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 4096x4096 copy,64,9.131,0.1427,9.825611,1.076068
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,single 4096x4096 shm,64,8.2907,0.1295,9.825611,1.185142
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,batch 10 images,16,4.9219,0.3076,27.824798,5.653265
+Mohammed Almuallem M2,Intel(R) Xeon(R) CPU E5-2673 v4 @ 2.30GHz,64,batch 30 images,32,8.5733,0.2679,89.359192,10.422928
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 512x512 copy,4,2.7568,0.6892,0.098178,0.035613
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 512x512 shm,8,4.6243,0.578,0.098178,0.021231
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 2048x2048 copy,16,4.7356,0.296,1.581499,0.33396
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 2048x2048 shm,16,4.7671,0.2979,1.581499,0.331754
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 4096x4096 copy,16,4.4568,0.2786,6.247426,1.401773
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,single 4096x4096 shm,16,4.4122,0.2758,6.247426,1.415943
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,batch 10 images,16,4.0329,0.2521,19.543433,4.84597
+Mohammed alqaffas,Intel(R) Core(TM) i9-10900F CPU @ 2.80GHz,20,batch 30 images,16,4.6302,0.2894,59.490626,12.848408
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 512x512 copy,4,2.7201,0.68,0.059069,0.021715
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 512x512 shm,8,3.7683,0.471,0.059069,0.015675
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 2048x2048 copy,16,4.1623,0.2601,0.965878,0.232053
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 2048x2048 shm,16,4.2463,0.2654,0.965878,0.227466
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 4096x4096 copy,16,4.237,0.2648,3.945666,0.931246
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,single 4096x4096 shm,16,4.1647,0.2603,3.945666,0.947397
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,batch 10 images,16,4.0413,0.2526,11.57603,2.864425
+Saeid Alshomali,12th Gen Intel(R) Core(TM) i5-12400F,12,batch 30 images,16,4.9432,0.3089,34.756067,7.031131
