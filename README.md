@@ -31,6 +31,19 @@ Each pixel is converted with the ITU-R BT.601 formula `Gray = 0.299 R + 0.587 G 
 * **Stage 3**: parallel version with Python `multiprocessing`, built on the same
   per-pixel function, so the parallel output is identical to the sequential one.
 
+## Results in short
+
+We ran the same benchmark on 13 machines (Intel and AMD x86-64, Apple ARM64; Windows, macOS and Linux).
+
+* On all 13 machines the parallel output was identical to the sequential output.
+* One 4096 × 4096 image, shared memory: median speed-up 3.08× with 4 processes and 5.56× with 16 (efficiency 0.35).
+* Best result: 9.13× with 64 processes on a 64-vCPU Xeon virtual machine (8.29× with shared memory).
+* Two Intel laptops (i7-12700H and i7-13620H) stayed at 2.0× to 3.4×.
+* Batch of 30 images: median speed-up 5.11× with 16 processes.
+
+The full numbers are in `results_stage3/combined/`, and the details are in our Stage 3 paper (submitted on Blackboard).
+Assignment 3 video: https://youtu.be/D4h-nUMnzsw
+
 ## Files
 
 | File | Purpose |
