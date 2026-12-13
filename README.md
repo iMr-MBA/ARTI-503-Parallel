@@ -1,5 +1,7 @@
 # ARTI 503: Parallel Grayscale Conversion for Large-Scale Image Batches
 
+> This repository is coursework for ARTI 503 at Imam Abdulrahman Bin Faisal University (Section 9MS2, Group G1). You may read it and learn from it, but please do not submit it as your own work.
+
 | | |
 |---|---|
 | **Course** | ARTI 503 Parallel Architecture and Programming |
