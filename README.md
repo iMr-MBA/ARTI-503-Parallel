@@ -74,7 +74,7 @@ python -m src.benchmark_parallel --name "Your Name"
 ```
 
 This tests 1, 2, 4, 8 and 16 worker processes on one image (512, 2048, 4096) and on
-batches of 10 and 30 images (2048×2048). It takes about 10–20 minutes. At the end it
+batches of 10 and 30 images (2048×2048). It takes about 10 to 20 minutes. At the end it
 prints the path of `results_stage3/stage3_<Your_Name>.zip`. Unzip it and upload the
 folder into `results_stage3/` in this repository (Add file > Upload files).
 
