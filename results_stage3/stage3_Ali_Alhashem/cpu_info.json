@@ -1,0 +1,13 @@
+{
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-13600K",
+  "cpu_clock_mhz": 3494,
+  "physical_cores": 14,
+  "logical_cpus": 20,
+  "total_ram": "31.7 GB",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.14",
+  "member": "Ali Alhashem",
+  "start_method": "spawn",
+  "total_benchmark_s": 431.0,
+  "all_outputs_match_sequential": true
+}
