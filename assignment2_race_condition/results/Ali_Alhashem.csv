@@ -1,0 +1,76 @@
+experiment,version,threads,correct,correct_runs,avg_s,min_s,max_s,speedup,note
+system,member,0,,,,,,,Ali Alhashem
+system,cpu,6,,,,,,,"Intel(R) Core(TM) Ultra 5 322"
+system,physical_cores,6,,,,,,,
+system,ram_gb,0,,,,,,,15.6
+system,os,0,,,,,,,Windows
+system,data_size,0,,,,,,,race=10000000 sort=50000000 runs=3
+histogram,sequential,1,YES,3,0.004667,0.004000,0.005000,1.000,baseline
+histogram,race (no sync),1,YES,3,0.004667,0.004000,0.005000,1.000,lost updates in last run = 0
+histogram,critical,1,YES,3,0.176000,0.174000,0.177000,0.027,
+histogram,lock,1,YES,3,0.480000,0.475000,0.483000,0.010,one omp_lock_t
+histogram,atomic,1,YES,3,0.043333,0.043000,0.044000,0.108,
+histogram,reduction,1,YES,3,0.005000,0.005000,0.005000,0.933,array reduction
+histogram,private buffer,1,YES,3,0.004667,0.004000,0.005000,1.000,local count + merge
+histogram,race (no sync),2,NO,0,0.047667,0.040000,0.057000,0.098,lost updates in last run = 919625
+histogram,critical,2,YES,3,0.376000,0.330000,0.407000,0.012,
+histogram,lock,2,YES,3,39.315000,38.545000,40.540000,0.000,one omp_lock_t
+histogram,atomic,2,YES,3,0.096000,0.095000,0.098000,0.049,
+histogram,reduction,2,YES,3,0.002667,0.002000,0.003000,1.750,array reduction
+histogram,private buffer,2,YES,3,0.002667,0.002000,0.003000,1.750,local count + merge
+histogram,race (no sync),4,NO,0,0.074667,0.074000,0.076000,0.062,lost updates in last run = 2289422
+histogram,critical,4,YES,3,0.358000,0.351000,0.362000,0.013,
+histogram,lock,4,YES,3,39.590000,38.135000,40.904000,0.000,one omp_lock_t
+histogram,atomic,4,YES,3,0.068333,0.059000,0.084000,0.068,
+histogram,reduction,4,YES,3,0.001667,0.001000,0.003000,2.800,array reduction
+histogram,private buffer,4,YES,3,0.002667,0.002000,0.003000,1.750,local count + merge
+histogram,race (no sync),6,NO,0,0.082000,0.080000,0.083000,0.057,lost updates in last run = 4317800
+histogram,critical,6,YES,3,0.517667,0.496000,0.534000,0.009,
+histogram,lock,6,YES,3,50.658333,34.453000,66.930000,0.000,one omp_lock_t
+histogram,atomic,6,YES,3,0.101667,0.097000,0.110000,0.046,
+histogram,reduction,6,YES,3,0.002333,0.001000,0.003000,2.000,array reduction
+histogram,private buffer,6,YES,3,0.002000,0.001000,0.003000,2.333,local count + merge
+checksum,sequential,1,YES,3,0.007333,0.007000,0.008000,1.000,baseline
+checksum,race (no sync),1,YES,3,0.007667,0.007000,0.008000,0.957,missing from sum in last run = 0
+checksum,critical,1,YES,3,0.187333,0.185000,0.190000,0.039,
+checksum,atomic,1,YES,3,0.065000,0.064000,0.067000,0.113,
+checksum,reduction,1,YES,3,0.007667,0.007000,0.008000,0.957,
+checksum,race (no sync),2,NO,0,0.004000,0.004000,0.004000,1.833,missing from sum in last run = 10737954816017647
+checksum,critical,2,YES,3,0.459000,0.406000,0.530000,0.016,
+checksum,atomic,2,YES,3,0.136667,0.134000,0.141000,0.054,
+checksum,reduction,2,YES,3,0.004333,0.004000,0.005000,1.692,
+checksum,race (no sync),4,NO,0,0.003000,0.002000,0.005000,2.444,missing from sum in last run = 16106943656457905
+checksum,critical,4,YES,3,0.422667,0.382000,0.462000,0.017,
+checksum,atomic,4,YES,3,0.469333,0.401000,0.517000,0.016,
+checksum,reduction,4,YES,3,0.002333,0.002000,0.003000,3.143,
+checksum,race (no sync),6,NO,0,0.002000,0.001000,0.003000,3.667,missing from sum in last run = 17897715824880302
+checksum,critical,6,YES,3,0.699000,0.684000,0.717000,0.010,
+checksum,atomic,6,YES,3,0.614000,0.580000,0.653000,0.012,
+checksum,reduction,6,YES,3,0.001667,0.001000,0.002000,4.400,
+partition,sequential,1,YES,3,0.082333,0.081000,0.083000,1.000,baseline
+partition,race (no sync),1,YES,3,0.083000,0.082000,0.084000,0.992,elements lost in last run = 0
+partition,critical,1,YES,3,0.188333,0.185000,0.194000,0.437,
+partition,atomic capture,1,YES,3,0.114667,0.111000,0.120000,0.718,
+partition,private count+prefix,1,YES,3,0.087000,0.083000,0.089000,0.946,two passes, no locks
+partition,race (no sync),2,NO,0,0.037000,0.036000,0.039000,2.225,elements lost in last run = 2500868
+partition,critical,2,YES,3,0.363667,0.343000,0.388000,0.226,
+partition,atomic capture,2,YES,3,0.180333,0.151000,0.206000,0.457,
+partition,private count+prefix,2,YES,3,0.046667,0.046000,0.047000,1.764,two passes, no locks
+partition,race (no sync),4,NO,0,0.019333,0.018000,0.021000,4.259,elements lost in last run = 3749220
+partition,critical,4,YES,3,0.367000,0.344000,0.379000,0.224,
+partition,atomic capture,4,YES,3,0.293000,0.270000,0.313000,0.281,
+partition,private count+prefix,4,YES,3,0.026000,0.025000,0.027000,3.167,two passes, no locks
+partition,race (no sync),6,NO,0,0.021000,0.019000,0.024000,3.921,elements lost in last run = 4165748
+partition,critical,6,YES,3,0.699667,0.668000,0.719000,0.118,
+partition,atomic capture,6,YES,3,0.309667,0.275000,0.335000,0.266,
+partition,private count+prefix,6,YES,3,0.021000,0.021000,0.021000,3.921,two passes, no locks
+sorting,std::sort,1,YES,3,4.412333,4.288333,4.521333,1.000,reference baseline
+sorting,radix sequential,1,YES,3,0.500333,0.470333,0.539333,8.819,
+sorting,radix parallel,1,YES,3,0.435000,0.404334,0.476333,10.143,private histograms
+sorting,merge sort (tasks),1,YES,3,4.998333,4.947333,5.074333,0.883,cutoff 100000
+sorting,radix parallel,2,YES,3,0.325667,0.310333,0.352333,13.549,private histograms
+sorting,merge sort (tasks),2,YES,3,2.703667,2.695333,2.715333,1.632,cutoff 100000
+sorting,radix parallel,4,YES,3,0.233333,0.221333,0.244333,18.910,private histograms
+sorting,merge sort (tasks),4,YES,3,1.867000,1.830333,1.896333,2.363,cutoff 100000
+sorting,radix parallel,6,YES,3,0.176000,0.169333,0.180333,25.070,private histograms
+sorting,merge sort (tasks),6,YES,3,1.538333,1.463333,1.611333,2.868,cutoff 100000

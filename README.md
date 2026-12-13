@@ -37,7 +37,7 @@ We ran the same benchmark on 13 machines (Intel and AMD x86-64, Apple ARM64; Win
 
 * On all 13 machines the parallel output was identical to the sequential output.
 * One 4096 × 4096 image, shared memory: median speed-up 3.08× with 4 processes and 5.56× with 16 (efficiency 0.35).
-* Best result: 9.13× with 64 processes on a 64-vCPU Xeon virtual machine (8.29× with shared memory).
+* Best result: 9.13× with 64 processes on a 64-vCPU Xeon virtual machine (8.29× with shared memory). The server has two Xeon E5-2673 v4 processors with 40 real cores in total.
 * Two Intel laptops (i7-12700H and i7-13620H) stayed at 2.0× to 3.4×.
 * Batch of 30 images: median speed-up 5.11× with 16 processes.
 
@@ -61,8 +61,9 @@ Assignment 3 video: https://youtu.be/D4h-nUMnzsw
 | Folder | Stage | Contents |
 |---|---|---|
 | `results/` | Stage 1 | Sequential timings on machine 1 (AMD Ryzen 7 7700, Linux) |
-| `results_machine2/` | Stage 1 | Sequential timings on machine 2 (Intel Xeon E5-2673 v4, 64 cores, Linux) |
+| `results_machine2/` | Stage 1 | Sequential timings on machine 2 (64-vCPU Linux virtual machine on a server with two Intel Xeon E5-2673 v4) |
 | `results_stage3/` | Stage 3 | One folder per member's machine with the parallel results |
+| `assignment2_race_condition/` | Assignment 2 | C++/OpenMP race-condition and sorting code, with the results of all 11 members |
 
 ## How the parallel version works
 
